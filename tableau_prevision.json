@@ -1,102 +1,102 @@
 [
   {
     "lieu": "Châtillon-en-Diois - Cirque d'Archiane",
-    "tn_prevue": 0.36079672772769167,
-    "tx_prevue": 3.3694969113388495
+    "tn_prevue": -3.698893371846057,
+    "tx_prevue": 0.17993440066627997
   },
   {
     "lieu": "Marignac-en-Diois",
-    "tn_prevue": 1.3056710291131979,
-    "tx_prevue": 3.5356895785706675
+    "tn_prevue": -2.589965077235185,
+    "tx_prevue": 0.36807612920178423
   },
   {
     "lieu": "Saint-Julien-en-Quint",
-    "tn_prevue": 1.5400252283268616,
-    "tx_prevue": 3.6295817751520927
+    "tn_prevue": -2.4536183270987753,
+    "tx_prevue": 0.6606713662255876
   },
   {
     "lieu": "La Chapelle-en-Vercors -  Combe-de-l'Oscence",
-    "tn_prevue": -1.1813847429703483,
-    "tx_prevue": 2.734048712814053
+    "tn_prevue": -5.427241485620009,
+    "tx_prevue": -2.1904155617520766
   },
   {
     "lieu": "La-Chapelle-en-Vercors - Combe de Darbounouse",
-    "tn_prevue": -2.162802022839129,
-    "tx_prevue": 0.023347612874147772
+    "tn_prevue": -8.103926533837791,
+    "tx_prevue": -4.942487884956293
   },
   {
     "lieu": "Lans-en-Vercors - Les Bruyères",
-    "tn_prevue": -0.16374075273258318,
-    "tx_prevue": 2.724921255289553
+    "tn_prevue": -10.087824224415677,
+    "tx_prevue": -2.2810052654382993
   },
   {
     "lieu": "Lans-en-Vercors - Les Allières",
-    "tn_prevue": -1.6002630407657112,
-    "tx_prevue": -0.482613336484046
+    "tn_prevue": -7.092216921409549,
+    "tx_prevue": -5.542965791559817
   },
   {
     "lieu": "Rochechinard",
-    "tn_prevue": 3.3720778043666875,
-    "tx_prevue": 6.292578833830571
+    "tn_prevue": -1.1689179647649222,
+    "tx_prevue": 0.2186674676001109
   },
   {
     "lieu": "Peyrus",
-    "tn_prevue": 4.708412738615438,
-    "tx_prevue": 7.493221869794636
+    "tn_prevue": -0.32761939929431033,
+    "tx_prevue": 2.428555206361988
   },
   {
     "lieu": "Méaudre",
-    "tn_prevue": -0.5909184354706631,
-    "tx_prevue": 2.977610133760725
+    "tn_prevue": -8.458523711866514,
+    "tx_prevue": -2.2863834807835186
   },
   {
     "lieu": "Crête de la Moucherolle - Villard de Lans",
-    "tn_prevue": -4.195953019337726,
-    "tx_prevue": -2.9860262046489194
+    "tn_prevue": -10.570062815970452,
+    "tx_prevue": -8.58550136464732
   },
   {
     "lieu": "Aurel-Vercheny",
-    "tn_prevue": 3.6505592973609793,
-    "tx_prevue": 5.581055423775145
+    "tn_prevue": -1.2930807376544124,
+    "tx_prevue": 3.4025643988881056
   },
   {
     "lieu": "Solaure-en-Diois",
-    "tn_prevue": 1.264944107782306,
-    "tx_prevue": 3.754153219973843
+    "tn_prevue": -1.3812433228057224,
+    "tx_prevue": 2.7135749125207553
   },
   {
     "lieu": "Recoubeau-Jansac",
-    "tn_prevue": 1.9649413766258386,
-    "tx_prevue": 3.6935799592213954
+    "tn_prevue": -0.7661404965394056,
+    "tx_prevue": 2.1606084471775713
   },
   {
     "lieu": "Menglon",
-    "tn_prevue": 1.4471391059618266,
-    "tx_prevue": 4.094573324195254
+    "tn_prevue": -2.1271139442209943,
+    "tx_prevue": 1.8908476973268842
   },
   {
     "lieu": "Saint-Nazaire-le-Désert",
-    "tn_prevue": 2.3843277283246165,
-    "tx_prevue": 4.584791039229213
+    "tn_prevue": -2.302416588931748,
+    "tx_prevue": 0.8619226566157592
   },
   {
     "lieu": "Crest",
-    "tn_prevue": 5.576784448417748,
-    "tx_prevue": 7.7300415653685715
+    "tn_prevue": -0.12692950489885868,
+    "tx_prevue": 3.847223787666028
   },
   {
     "lieu": "Granges lès Beaumont",
-    "tn_prevue": 4.668176659811297,
-    "tx_prevue": 7.704494144827134
+    "tn_prevue": 1.2634958920473183,
+    "tx_prevue": 4.8582773993936375
   },
   {
     "lieu": "Engins",
-    "tn_prevue": 0.398205042939164,
-    "tx_prevue": 2.6181135301766343
+    "tn_prevue": -7.067779658041439,
+    "tx_prevue": -1.9673956967799024
   },
   {
     "lieu": "Doline de Chaud Clapier",
-    "tn_prevue": -2.388518175900625,
-    "tx_prevue": 0.07325547642096397
+    "tn_prevue": -7.534327932811341,
+    "tx_prevue": -5.187306268234068
   }
 ]
